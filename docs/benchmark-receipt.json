@@ -1,0 +1,13 @@
+{
+  "disclaimer": "Synthetic single-machine measurement; not a production SLA.",
+  "first_scan_parsed": 1001,
+  "first_scan_seconds": 0.3638,
+  "indexed_files": 1001,
+  "local_edges": 999,
+  "report_files": 5,
+  "report_seconds": 0.0695,
+  "requested_source_files": 1000,
+  "second_scan_parsed": 0,
+  "second_scan_reused": 1001,
+  "second_scan_seconds": 0.3608
+}

@@ -1,0 +1,9 @@
+Codebase Lens
+Copyright (c) 2026 nicks2025fk
+
+Product research and architecture were informed by Code-Graph-RAG:
+Copyright (c) 2025 Vitali Avagyan, licensed under the MIT License.
+
+This repository is a clean product implementation. It does not copy the
+upstream Git history, caches, model weights, bundled documents, credentials,
+or release configuration. See docs/product-audit.md and docs/upstream-license.txt.
